@@ -1,0 +1,918 @@
+{
+  "meta": {
+    "name": "Торты для всех",
+    "slogan": "Делаем жизнь слаще с 2020 года 🍰"
+  },
+  "categories": {
+    "День_рождения": [
+      {
+        "id": "День_рождения_1",
+        "title": {
+          "ru": "День_рождения #1",
+          "en": "День_рождения #1"
+        },
+        "price": 900,
+        "weight": "350 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный День_рождения #1",
+          "en": "Delicious День_рождения #1"
+        },
+        "image": "images/День_рождения/День_рождения_1.png"
+      },
+      {
+        "id": "День_рождения_2",
+        "title": {
+          "ru": "День_рождения #2",
+          "en": "День_рождения #2"
+        },
+        "price": 1000,
+        "weight": "400 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный День_рождения #2",
+          "en": "Delicious День_рождения #2"
+        },
+        "image": "images/День_рождения/День_рождения_2.png"
+      },
+      {
+        "id": "День_рождения_3",
+        "title": {
+          "ru": "День_рождения #3",
+          "en": "День_рождения #3"
+        },
+        "price": 1100,
+        "weight": "450 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный День_рождения #3",
+          "en": "Delicious День_рождения #3"
+        },
+        "image": "images/День_рождения/День_рождения_3.png"
+      },
+      {
+        "id": "День_рождения_4",
+        "title": {
+          "ru": "День_рождения #4",
+          "en": "День_рождения #4"
+        },
+        "price": 1200,
+        "weight": "500 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный День_рождения #4",
+          "en": "Delicious День_рождения #4"
+        },
+        "image": "images/День_рождения/День_рождения_4.png"
+      },
+      {
+        "id": "День_рождения_5",
+        "title": {
+          "ru": "День_рождения #5",
+          "en": "День_рождения #5"
+        },
+        "price": 1300,
+        "weight": "550 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный День_рождения #5",
+          "en": "Delicious День_рождения #5"
+        },
+        "image": "images/День_рождения/День_рождения_5.png"
+      },
+      {
+        "id": "День_рождения_6",
+        "title": {
+          "ru": "День_рождения #6",
+          "en": "День_рождения #6"
+        },
+        "price": 1400,
+        "weight": "600 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный День_рождения #6",
+          "en": "Delicious День_рождения #6"
+        },
+        "image": "images/День_рождения/День_рождения_6.png"
+      },
+      {
+        "id": "День_рождения_7",
+        "title": {
+          "ru": "День_рождения #7",
+          "en": "День_рождения #7"
+        },
+        "price": 1500,
+        "weight": "650 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный День_рождения #7",
+          "en": "Delicious День_рождения #7"
+        },
+        "image": "images/День_рождения/День_рождения_7.png"
+      },
+      {
+        "id": "День_рождения_8",
+        "title": {
+          "ru": "День_рождения #8",
+          "en": "День_рождения #8"
+        },
+        "price": 1600,
+        "weight": "700 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный День_рождения #8",
+          "en": "Delicious День_рождения #8"
+        },
+        "image": "images/День_рождения/День_рождения_8.png"
+      },
+      {
+        "id": "День_рождения_9",
+        "title": {
+          "ru": "День_рождения #9",
+          "en": "День_рождения #9"
+        },
+        "price": 1700,
+        "weight": "750 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный День_рождения #9",
+          "en": "Delicious День_рождения #9"
+        },
+        "image": "images/День_рождения/День_рождения_9.png"
+      },
+      {
+        "id": "День_рождения_10",
+        "title": {
+          "ru": "День_рождения #10",
+          "en": "День_рождения #10"
+        },
+        "price": 1800,
+        "weight": "800 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный День_рождения #10",
+          "en": "Delicious День_рождения #10"
+        },
+        "image": "images/День_рождения/День_рождения_10.png"
+      }
+    ],
+    "Новый_год": [
+      {
+        "id": "Новый_год_1",
+        "title": {
+          "ru": "Новый_год #1",
+          "en": "Новый_год #1"
+        },
+        "price": 900,
+        "weight": "350 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Новый_год #1",
+          "en": "Delicious Новый_год #1"
+        },
+        "image": "images/Новый_год/Новый_год_1.png"
+      },
+      {
+        "id": "Новый_год_2",
+        "title": {
+          "ru": "Новый_год #2",
+          "en": "Новый_год #2"
+        },
+        "price": 1000,
+        "weight": "400 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Новый_год #2",
+          "en": "Delicious Новый_год #2"
+        },
+        "image": "images/Новый_год/Новый_год_2.png"
+      },
+      {
+        "id": "Новый_год_3",
+        "title": {
+          "ru": "Новый_год #3",
+          "en": "Новый_год #3"
+        },
+        "price": 1100,
+        "weight": "450 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Новый_год #3",
+          "en": "Delicious Новый_год #3"
+        },
+        "image": "images/Новый_год/Новый_год_3.png"
+      },
+      {
+        "id": "Новый_год_4",
+        "title": {
+          "ru": "Новый_год #4",
+          "en": "Новый_год #4"
+        },
+        "price": 1200,
+        "weight": "500 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Новый_год #4",
+          "en": "Delicious Новый_год #4"
+        },
+        "image": "images/Новый_год/Новый_год_4.png"
+      },
+      {
+        "id": "Новый_год_5",
+        "title": {
+          "ru": "Новый_год #5",
+          "en": "Новый_год #5"
+        },
+        "price": 1300,
+        "weight": "550 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Новый_год #5",
+          "en": "Delicious Новый_год #5"
+        },
+        "image": "images/Новый_год/Новый_год_5.png"
+      },
+      {
+        "id": "Новый_год_6",
+        "title": {
+          "ru": "Новый_год #6",
+          "en": "Новый_год #6"
+        },
+        "price": 1400,
+        "weight": "600 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Новый_год #6",
+          "en": "Delicious Новый_год #6"
+        },
+        "image": "images/Новый_год/Новый_год_6.png"
+      },
+      {
+        "id": "Новый_год_7",
+        "title": {
+          "ru": "Новый_год #7",
+          "en": "Новый_год #7"
+        },
+        "price": 1500,
+        "weight": "650 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Новый_год #7",
+          "en": "Delicious Новый_год #7"
+        },
+        "image": "images/Новый_год/Новый_год_7.png"
+      },
+      {
+        "id": "Новый_год_8",
+        "title": {
+          "ru": "Новый_год #8",
+          "en": "Новый_год #8"
+        },
+        "price": 1600,
+        "weight": "700 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Новый_год #8",
+          "en": "Delicious Новый_год #8"
+        },
+        "image": "images/Новый_год/Новый_год_8.png"
+      },
+      {
+        "id": "Новый_год_9",
+        "title": {
+          "ru": "Новый_год #9",
+          "en": "Новый_год #9"
+        },
+        "price": 1700,
+        "weight": "750 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Новый_год #9",
+          "en": "Delicious Новый_год #9"
+        },
+        "image": "images/Новый_год/Новый_год_9.png"
+      },
+      {
+        "id": "Новый_год_10",
+        "title": {
+          "ru": "Новый_год #10",
+          "en": "Новый_год #10"
+        },
+        "price": 1800,
+        "weight": "800 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Новый_год #10",
+          "en": "Delicious Новый_год #10"
+        },
+        "image": "images/Новый_год/Новый_год_10.png"
+      }
+    ],
+    "Свадебные": [
+      {
+        "id": "Свадебные_1",
+        "title": {
+          "ru": "Свадебные #1",
+          "en": "Свадебные #1"
+        },
+        "price": 900,
+        "weight": "350 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Свадебные #1",
+          "en": "Delicious Свадебные #1"
+        },
+        "image": "images/Свадебные/Свадебные_1.png"
+      },
+      {
+        "id": "Свадебные_2",
+        "title": {
+          "ru": "Свадебные #2",
+          "en": "Свадебные #2"
+        },
+        "price": 1000,
+        "weight": "400 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Свадебные #2",
+          "en": "Delicious Свадебные #2"
+        },
+        "image": "images/Свадебные/Свадебные_2.png"
+      },
+      {
+        "id": "Свадебные_3",
+        "title": {
+          "ru": "Свадебные #3",
+          "en": "Свадебные #3"
+        },
+        "price": 1100,
+        "weight": "450 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Свадебные #3",
+          "en": "Delicious Свадебные #3"
+        },
+        "image": "images/Свадебные/Свадебные_3.png"
+      },
+      {
+        "id": "Свадебные_4",
+        "title": {
+          "ru": "Свадебные #4",
+          "en": "Свадебные #4"
+        },
+        "price": 1200,
+        "weight": "500 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Свадебные #4",
+          "en": "Delicious Свадебные #4"
+        },
+        "image": "images/Свадебные/Свадебные_4.png"
+      },
+      {
+        "id": "Свадебные_5",
+        "title": {
+          "ru": "Свадебные #5",
+          "en": "Свадебные #5"
+        },
+        "price": 1300,
+        "weight": "550 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Свадебные #5",
+          "en": "Delicious Свадебные #5"
+        },
+        "image": "images/Свадебные/Свадебные_5.png"
+      },
+      {
+        "id": "Свадебные_6",
+        "title": {
+          "ru": "Свадебные #6",
+          "en": "Свадебные #6"
+        },
+        "price": 1400,
+        "weight": "600 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Свадебные #6",
+          "en": "Delicious Свадебные #6"
+        },
+        "image": "images/Свадебные/Свадебные_6.png"
+      },
+      {
+        "id": "Свадебные_7",
+        "title": {
+          "ru": "Свадебные #7",
+          "en": "Свадебные #7"
+        },
+        "price": 1500,
+        "weight": "650 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Свадебные #7",
+          "en": "Delicious Свадебные #7"
+        },
+        "image": "images/Свадебные/Свадебные_7.png"
+      },
+      {
+        "id": "Свадебные_8",
+        "title": {
+          "ru": "Свадебные #8",
+          "en": "Свадебные #8"
+        },
+        "price": 1600,
+        "weight": "700 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Свадебные #8",
+          "en": "Delicious Свадебные #8"
+        },
+        "image": "images/Свадебные/Свадебные_8.png"
+      },
+      {
+        "id": "Свадебные_9",
+        "title": {
+          "ru": "Свадебные #9",
+          "en": "Свадебные #9"
+        },
+        "price": 1700,
+        "weight": "750 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Свадебные #9",
+          "en": "Delicious Свадебные #9"
+        },
+        "image": "images/Свадебные/Свадебные_9.png"
+      },
+      {
+        "id": "Свадебные_10",
+        "title": {
+          "ru": "Свадебные #10",
+          "en": "Свадебные #10"
+        },
+        "price": 1800,
+        "weight": "800 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Свадебные #10",
+          "en": "Delicious Свадебные #10"
+        },
+        "image": "images/Свадебные/Свадебные_10.png"
+      }
+    ],
+    "Детские": [
+      {
+        "id": "Детские_1",
+        "title": {
+          "ru": "Детские #1",
+          "en": "Детские #1"
+        },
+        "price": 900,
+        "weight": "350 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Детские #1",
+          "en": "Delicious Детские #1"
+        },
+        "image": "images/Детские/Детские_1.png"
+      },
+      {
+        "id": "Детские_2",
+        "title": {
+          "ru": "Детские #2",
+          "en": "Детские #2"
+        },
+        "price": 1000,
+        "weight": "400 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Детские #2",
+          "en": "Delicious Детские #2"
+        },
+        "image": "images/Детские/Детские_2.png"
+      },
+      {
+        "id": "Детские_3",
+        "title": {
+          "ru": "Детские #3",
+          "en": "Детские #3"
+        },
+        "price": 1100,
+        "weight": "450 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Детские #3",
+          "en": "Delicious Детские #3"
+        },
+        "image": "images/Детские/Детские_3.png"
+      },
+      {
+        "id": "Детские_4",
+        "title": {
+          "ru": "Детские #4",
+          "en": "Детские #4"
+        },
+        "price": 1200,
+        "weight": "500 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Детские #4",
+          "en": "Delicious Детские #4"
+        },
+        "image": "images/Детские/Детские_4.png"
+      },
+      {
+        "id": "Детские_5",
+        "title": {
+          "ru": "Детские #5",
+          "en": "Детские #5"
+        },
+        "price": 1300,
+        "weight": "550 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Детские #5",
+          "en": "Delicious Детские #5"
+        },
+        "image": "images/Детские/Детские_5.png"
+      },
+      {
+        "id": "Детские_6",
+        "title": {
+          "ru": "Детские #6",
+          "en": "Детские #6"
+        },
+        "price": 1400,
+        "weight": "600 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Детские #6",
+          "en": "Delicious Детские #6"
+        },
+        "image": "images/Детские/Детские_6.png"
+      },
+      {
+        "id": "Детские_7",
+        "title": {
+          "ru": "Детские #7",
+          "en": "Детские #7"
+        },
+        "price": 1500,
+        "weight": "650 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Детские #7",
+          "en": "Delicious Детские #7"
+        },
+        "image": "images/Детские/Детские_7.png"
+      },
+      {
+        "id": "Детские_8",
+        "title": {
+          "ru": "Детские #8",
+          "en": "Детские #8"
+        },
+        "price": 1600,
+        "weight": "700 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Детские #8",
+          "en": "Delicious Детские #8"
+        },
+        "image": "images/Детские/Детские_8.png"
+      },
+      {
+        "id": "Детские_9",
+        "title": {
+          "ru": "Детские #9",
+          "en": "Детские #9"
+        },
+        "price": 1700,
+        "weight": "750 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Детские #9",
+          "en": "Delicious Детские #9"
+        },
+        "image": "images/Детские/Детские_9.png"
+      },
+      {
+        "id": "Детские_10",
+        "title": {
+          "ru": "Детские #10",
+          "en": "Детские #10"
+        },
+        "price": 1800,
+        "weight": "800 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Детские #10",
+          "en": "Delicious Детские #10"
+        },
+        "image": "images/Детские/Детские_10.png"
+      }
+    ],
+    "Особые": [
+      {
+        "id": "Особые_1",
+        "title": {
+          "ru": "Особые #1",
+          "en": "Особые #1"
+        },
+        "price": 900,
+        "weight": "350 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Особые #1",
+          "en": "Delicious Особые #1"
+        },
+        "image": "images/Особые/Особые_1.png"
+      },
+      {
+        "id": "Особые_2",
+        "title": {
+          "ru": "Особые #2",
+          "en": "Особые #2"
+        },
+        "price": 1000,
+        "weight": "400 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Особые #2",
+          "en": "Delicious Особые #2"
+        },
+        "image": "images/Особые/Особые_2.png"
+      },
+      {
+        "id": "Особые_3",
+        "title": {
+          "ru": "Особые #3",
+          "en": "Особые #3"
+        },
+        "price": 1100,
+        "weight": "450 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Особые #3",
+          "en": "Delicious Особые #3"
+        },
+        "image": "images/Особые/Особые_3.png"
+      },
+      {
+        "id": "Особые_4",
+        "title": {
+          "ru": "Особые #4",
+          "en": "Особые #4"
+        },
+        "price": 1200,
+        "weight": "500 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Особые #4",
+          "en": "Delicious Особые #4"
+        },
+        "image": "images/Особые/Особые_4.png"
+      },
+      {
+        "id": "Особые_5",
+        "title": {
+          "ru": "Особые #5",
+          "en": "Особые #5"
+        },
+        "price": 1300,
+        "weight": "550 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Особые #5",
+          "en": "Delicious Особые #5"
+        },
+        "image": "images/Особые/Особые_5.png"
+      },
+      {
+        "id": "Особые_6",
+        "title": {
+          "ru": "Особые #6",
+          "en": "Особые #6"
+        },
+        "price": 1400,
+        "weight": "600 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Особые #6",
+          "en": "Delicious Особые #6"
+        },
+        "image": "images/Особые/Особые_6.png"
+      },
+      {
+        "id": "Особые_7",
+        "title": {
+          "ru": "Особые #7",
+          "en": "Особые #7"
+        },
+        "price": 1500,
+        "weight": "650 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Особые #7",
+          "en": "Delicious Особые #7"
+        },
+        "image": "images/Особые/Особые_7.png"
+      },
+      {
+        "id": "Особые_8",
+        "title": {
+          "ru": "Особые #8",
+          "en": "Особые #8"
+        },
+        "price": 1600,
+        "weight": "700 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Особые #8",
+          "en": "Delicious Особые #8"
+        },
+        "image": "images/Особые/Особые_8.png"
+      },
+      {
+        "id": "Особые_9",
+        "title": {
+          "ru": "Особые #9",
+          "en": "Особые #9"
+        },
+        "price": 1700,
+        "weight": "750 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Особые #9",
+          "en": "Delicious Особые #9"
+        },
+        "image": "images/Особые/Особые_9.png"
+      },
+      {
+        "id": "Особые_10",
+        "title": {
+          "ru": "Особые #10",
+          "en": "Особые #10"
+        },
+        "price": 1800,
+        "weight": "800 g",
+        "ingredients": {
+          "ru": "мука, сахар, яйца, сливки",
+          "en": "flour, sugar, eggs, cream"
+        },
+        "description": {
+          "ru": "Вкусный Особые #10",
+          "en": "Delicious Особые #10"
+        },
+        "image": "images/Особые/Особые_10.png"
+      }
+    ]
+  }
+}

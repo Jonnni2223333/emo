@@ -1,0 +1,11 @@
+
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Admin Panel</title></head><body>
+<h1>Admin Panel</h1>
+<p>Use ?key=ADMIN_KEY to view orders.</p>
+<div id="out">Loading...</div>
+<script>
+async function load(){ const key = new URLSearchParams(location.search).get('key')||''; const res = await fetch('/admin/orders?key='+encodeURIComponent(key)); const j = await res.json(); document.getElementById('out').textContent = JSON.stringify(j, null, 2); }
+load();
+</script>
+</body></html>
